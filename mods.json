@@ -1849,7 +1849,7 @@
     "internalName": "sword-deities-mod",
     "name": "PHIGHTING! SWORD DEITIES",
     "author": "BlueDoves3821",
-    "lastUpdated": "2026-12-01T17:55:53Z",
+    "lastUpdated": "2026-12-02T00:48:44Z",
     "stars": 5,
     "version": "2.16",
     "minGameVersion": "136.1",
@@ -5824,14 +5824,15 @@
     "internalName": "polychromatism",
     "name": "Polychromatism - Rutile Update",
     "author": "[cyan]heccor",
-    "lastUpdated": "2026-12-01T16:48:39Z",
-    "stars": 1,
+    "lastUpdated": "2026-12-02T01:40:23Z",
+    "stars": 2,
     "version": "0.3.2",
     "minGameVersion": "160.3",
-    "hasIcon": false,
+    "hasIcon": true,
     "hasScripts": false,
     "hasJava": false,
-    "description": "this mod is in development. \n[gray]forgot to mention that it's not intended to be playable outside of sandbox until release of 1.0.0"
+    "description": "this mod is in development. \n[gray]forgot to mention that it's not intended to be playable outside of sandbox until release of 1.0.0",
+    "iconHash": "760E568B77C9C93ACF87B4EFA506727335EB0FD47FD525EEC64F967AC57AE7C1"
   },
   {
     "repo": "henbean/enkrie",
@@ -8728,20 +8729,6 @@
     "description": "Мод добавляющий много нового контента."
   },
   {
-    "repo": "mq-1175/cursed-ass-heat-efficiency",
-    "internalName": "heatgaming",
-    "name": "Cursed Heat Efficiency",
-    "author": "ScarredFlower",
-    "lastUpdated": "2024-11-06T04:28:59Z",
-    "stars": 2,
-    "version": "1.0.0",
-    "minGameVersion": "146",
-    "hasIcon": false,
-    "hasScripts": true,
-    "hasJava": false,
-    "description": "go ahead, spam heater to ur crafters."
-  },
-  {
     "repo": "mr816543/endless_compression",
     "internalName": "ec",
     "name": "无尽压缩Endless Compression",
@@ -9909,7 +9896,7 @@
     "internalName": "bloodbot",
     "name": "BloodBot AI",
     "author": "BloodBot",
-    "lastUpdated": "2026-11-30T01:20:32Z",
+    "lastUpdated": "2026-12-02T00:22:34Z",
     "stars": 2,
     "version": "0.1",
     "minGameVersion": "154",
@@ -10824,6 +10811,20 @@
     "hasScripts": true,
     "hasJava": false,
     "description": "Machines close to each other work together as one; drills, pumps, factories, generators, reactors. A single input or output serves the whole line.\n\nv1.11.7\nDrills now accept raw items only, so items from crafters can't enter them. This makes the drills uncloggable when placed alongside factories\nThis makes for neat base designs because I have ocd and I cant take it when I see them all wonky ahh\n\nv1.11.3\nFixed the drills that \"were\" letting items pass through them... but it was inconsistent.. this problem also broke my intention of being able to chain them with factories that require their inputs but they were also exporting their produced materials to the drills instead xd\n\nv1.11.1\nTurrets: chaining turrets of the same type share coolant, so one conduit cools a whole arsenal of turrets, except ammo. They still need seperate ammo inputs tho\nConveyors can now pass items through any drill in a chain, and those items flow to the chain's exit\n\nv1.10.0 - Balance update\nDrill and pump capacities lowered from 50 to their vanilla values (e.g. pneumatic drill = 10 item capacity) to keep them balanced\n\nv1.9.1 - Hotfix\nFixed long chains of factories (more than 5) not fully emptying through a single output. Products now drain toward the factory touching an output, so the far end empties too. If the output is removed or blocked for a while, the chain spreads evenly again and recovers when another output line is connected. One output line can only carry so much, so use a faster or higher storage belt if a chain holds up\n\nv1.9\nReactors: touching reactors balance their coolant, so one conduit feeds the whole row. However, fuel is never moved\nFactories: touching factories of the same type share inputs and outputs, so one pipe, conveyor and output line serve a whole row (except unit factories)\nDrills: boost liquids like water is now shared along the chain"
+  },
+  {
+    "repo": "ranii-reprograms/potato-optimizer",
+    "internalName": "potato-optimizer",
+    "name": "Potato Phone FPS Booster",
+    "author": "Ranii-Reprograms",
+    "lastUpdated": "2026-12-02T01:37:29Z",
+    "stars": 0,
+    "version": "1.0",
+    "minGameVersion": "160",
+    "hasIcon": false,
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Strips heavy mobile rendering overhead, particles, lights, and block animations for smooth late-game survival."
   },
   {
     "repo": "raviravirego76466/as-extras",
