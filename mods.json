@@ -2223,6 +2223,21 @@
     "description": "This mod replaces set by default sound effects with some audio-memes.\r\nThis mod is under construction!"
   },
   {
+    "repo": "capueinedaffe-cmd/float-damage-text",
+    "internalName": "damage-numbers",
+    "name": "Float damage text",
+    "author": "]R]a]i]n",
+    "lastUpdated": "2026-11-13T03:15:05Z",
+    "stars": 3,
+    "version": "1.0.6",
+    "minGameVersion": "160.5",
+    "hasIcon": true,
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "FLOATING DAMAGE\nTEXT BROOO!!!!!!",
+    "iconHash": "5F0E49FABFD179A4C7BC6E43248DD568DEEF616395BC7731A3622AD294E0D914"
+  },
+  {
     "repo": "cardillan/mlogassertions",
     "internalName": "mlog-assertions-8",
     "name": "Mlog Dev Tools",
@@ -9186,7 +9201,7 @@
     "internalName": "newex",
     "name": "NeoWex v1.0.28 T",
     "author": "XakyW56",
-    "lastUpdated": "2026-12-05T12:19:37Z",
+    "lastUpdated": "2026-12-06T04:28:20Z",
     "stars": 2,
     "version": "v1.0.28",
     "minGameVersion": "157",
@@ -12234,7 +12249,7 @@
     "name": "New Horizon schematics pack",
     "author": "Silin Veredno",
     "lastUpdated": "2026-07-04T19:46:32Z",
-    "stars": 8,
+    "stars": 9,
     "version": "2.1.0",
     "minGameVersion": "146",
     "hasIcon": true,
@@ -12292,7 +12307,7 @@
     "internalName": "erekir092",
     "name": "Erekir-092",
     "author": "[#D0FFD0]sky[][#B5FDE8]eb[][#99FAFF]ox[]",
-    "lastUpdated": "2026-12-06T03:38:46Z",
+    "lastUpdated": "2026-12-06T04:14:37Z",
     "stars": 0,
     "version": "0.1",
     "minGameVersion": "159",
@@ -12550,6 +12565,20 @@
     "hasJava": false,
     "description": "A complete standalone cryogenic technology ecosystem and expansion for Mindustry.\n100% self-contained: features zero dependencies on vanilla resources, ammo, or crafting trees.\n\nFeatures:\n- Command Cores (3 Tiers): Core: Frost (3x3), Core: Glacier (4x4), Core: Cryosphere (5x5)\n- Core Constructor Units (3): Frost Alpha, Frost Beta, Frost Gamma\n- Natural Ores (6): Glacite, Cryo-Shale, Boreonite, Polar Quartz, Frost-Magnetite, Boreal Clathrate\n- Industrial Materials (12): Subzero Silicon, Cryo-Glass, Gelid Polymer, Cryo-Fiber, Endothermic Salt, Cryo-Processor, Aero-Glacite, Superconducting Solenoid, Cryo-Crystal, Cryo-Alloy, Cryo-Nanites, Quantum Condensate\n- Refineries & Chemical Plants (11): Cryo-Synthesizer, Cryo-Glass Kiln, Polymer Press, Fiber Extruder, Endothermic Vat, Processor Assembler, Cavitation Foundry, Solenoid Winder, Cryo-Crystallizer, Industrial Crystallizer, Cryo-Alloy Foundry, Nanite Fabricator, Quantum Condenser\n- Combat Units (6 across 2 Tiers):\n* Tier 1: Boreas (interceptor), Sleet (walker mech), Icebreaker (naval cutter)\n* Tier 2: Tempest (heavy strike craft), Hailstorm (armored assault mech), Glacier Cruiser (naval battlecruiser)\n- Unit Facilities (3): Cryo Unit Factory, Cryo Naval Shipyard, Cryo Reconstructor\n- Power & Grid: Cryo Hydro-Turbine (shallow water), Thermo-Stirling Engine, Zero-Point Cryo-Reactor, Cryo Node, Large Cryo Node\n- Logistics Suite: Complete solid & liquid cryogenic transport networks\n- Heavy Turrets: Frostbite, Permafrost, Absolute Zero, Glacialis Railgun, Blizzard Rotary Cannon, Avalanche Torpedo Launcher\n- Fortifications: Glacite Walls, Cryo Nova Walls, Shielded Superconducting Walls\n- Custom Campaign Planet: Nivalis (4 Progressive Sectors with custom environmental blocks, 4+ min prep timers, and climax 2-Core Attack Map)",
     "iconHash": "E1654EA46AC6525ACB3AC23F8E6BA3B35A56902464F655F68744543135FAA97D"
+  },
+  {
+    "repo": "sonip362/endustry",
+    "internalName": "endustry",
+    "name": "Endustry",
+    "author": "Endustry Team",
+    "lastUpdated": "2026-12-06T05:15:02Z",
+    "stars": 1,
+    "version": "0.1.0",
+    "minGameVersion": "136",
+    "hasIcon": false,
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Step into the abyss. Endustry brings the alien, desolate, and heavily resource-rich atmosphere of Minecraft's End dimension to Mindustry.\nRebuild, automate, and defend in a gravity-defying void where energy, genetics, and alien flora collide."
   },
   {
     "repo": "sova444/compressing-mod",
@@ -14452,14 +14481,14 @@
     "internalName": "sector-production-overview",
     "name": "Sector Production Overview / 区块产量总览",
     "author": "123456",
-    "lastUpdated": "2026-12-05T14:49:44Z",
+    "lastUpdated": "2026-12-06T04:44:30Z",
     "stars": 2,
-    "version": "1.8",
+    "version": "1.8.2",
     "minGameVersion": "160",
     "hasIcon": false,
     "hasScripts": false,
     "hasJava": true,
-    "description": "在战役星球地图上添加「产量总览」按钮，在一个窗口内查看当前星球所有已占领区块的资源产量、发射与接收速率，可按资源排序、点击区块跳转，并支持名称/全拼/拼音首字母搜索区块；模组的资源统计会替代原版区块详情页的资源统计，在区块中时总览置顶显示当前区块，并在当前区块资源产量为负时按设定间隔提醒；设置中可切换每秒/每分钟单位、资源列对齐方式、自定义资源顺序、显示内容、负产量提醒开关与间隔、视野缩放范围、镜头缩放速度与更新镜像站。Adds a Production Overview button to the campaign planet map: see every captured sector's resource production, launches and receives in one window, sort by resource, click a sector to jump to it, and search sectors by name, full pinyin or pinyin initials. The mod's resource stats replace the vanilla sector stats page, the current sector is pinned at the top while playing, and negative resource output triggers a reminder at the configured interval. The mod settings offer per-second/per-minute units, resource column alignment, a custom resource order, displayed sections, a negative-output reminder toggle and interval, the camera zoom range and zoom speed, plus a configurable update mirror."
+    "description": "在战役星球地图上添加「产量总览」按钮，在一个窗口内查看当前星球所有已占领区块的资源产量、发射与接收速率，可按资源排序、点击区块跳转，并支持名称/全拼/拼音首字母搜索区块；模组的资源统计会替代原版区块详情页的资源统计，在区块中时总览置顶显示当前区块，并在当前区块资源产量为负时按设定间隔提醒；设置中可切换每秒/每分钟单位、资源列对齐方式、自定义资源顺序、显示内容、负产量提醒开关、间隔与水平/垂直位置、视野缩放范围、镜头缩放速度与更新镜像站。Adds a Production Overview button to the campaign planet map: see every captured sector's resource production, launches and receives in one window, sort by resource, click a sector to jump to it, and search sectors by name, full pinyin or pinyin initials. The mod's resource stats replace the vanilla sector stats page, the current sector is pinned at the top while playing, and negative resource output triggers a reminder at the configured interval. The mod settings offer per-second/per-minute units, resource column alignment, a custom resource order, displayed sections, a negative-output reminder toggle, interval and horizontal/vertical position, the camera zoom range and zoom speed, plus a configurable update mirror."
   },
   {
     "repo": "wwc92222khang-afk/mod",
