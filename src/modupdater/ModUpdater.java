@@ -48,7 +48,8 @@ public class ModUpdater{
         "chuvaak410-cmd/GriefersToolsMod",
         "raviraviravi98989-byte/Frostnova",
         "raviraviravi98989-byte/Project",
-        "MINDTECH-Industries/MINDTECH" //obviously botted stars + very suspicious behavior via stolen sprites
+        "MINDTECH-Industries/MINDTECH", //obviously botted stars + very suspicious behavior via stolen sprites
+        "alexeysinelnik2000-code/mindustry-mod-Flying-bases"
     );
     static final Pattern modVersionPattern = Pattern.compile("\\[[vb](\\d+)(?:\\.(\\d+))?\\]");
     static final String topic = "mindustry-mod";
