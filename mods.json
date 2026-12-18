@@ -994,7 +994,7 @@
     "internalName": "galaxy",
     "name": "星系Galaxy",
     "author": "黯\n贴图: more_rainbow, BXLEXF, 2356, 画盒豆腐, 我酸了\n原版JS: 画盒豆腐, 老贼\n技术支持: 全体群员",
-    "lastUpdated": "2026-12-18T12:51:52Z",
+    "lastUpdated": "2026-12-18T14:45:15Z",
     "stars": 2,
     "version": "2.1.14",
     "minGameVersion": "160.8",
@@ -3565,7 +3565,7 @@
     "internalName": "neon",
     "name": "Neon / 氖",
     "author": "DeterMination (BEK)",
-    "lastUpdated": "2026-12-18T11:55:28Z",
+    "lastUpdated": "2026-12-18T15:46:24Z",
     "stars": 35,
     "version": "200009",
     "minGameVersion": "160.1",
@@ -6541,6 +6541,20 @@
     "iosCompatible": true
   },
   {
+    "repo": "kandasamyangelo66-lgtm/mindustry-flood",
+    "internalName": "flood-mod",
+    "name": "Flood Mod",
+    "author": "Flood logic by Makise (map 'flood 55'), ported to a mod",
+    "lastUpdated": "2026-11-10T15:01:37Z",
+    "stars": 1,
+    "version": "1.4.0",
+    "minGameVersion": "146",
+    "hasIcon": false,
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "Makes the flood from the map 'flood 55' work on any map, for the red, blue, green and purple teams. Flood blocks: conveyor, titanium conveyor, scrap wall (the map's three tiers, same growth rules, speed scaling, damage and caps) plus a stronger, slower thorium wall tier. The vanilla Force Projector holds the flood back: weak flood cannot enter, strong flood creeps in slowly, flood pressure and exploding crawlers break it, then the flood pours in. Cores are never overwritten and flood blasts never reach the yellow core. Flyers over flood and ground machines next to it take damage. Blocks (Effects menu): Flood Seed and Flood Seed Thorium in red, blue, green, purple. Chat: /flood stats | seed | team | corewar | on | off. Settings: Flood."
+  },
+  {
     "repo": "kang12341/ericweimod",
     "internalName": "埃里克卫星",
     "name": "埃里克卫星",
@@ -6622,6 +6636,26 @@
     "hasScripts": false,
     "hasJava": true,
     "description": "Adds tools for automatically filling resource patches with drills"
+  },
+  {
+    "repo": "keainie77/mindustry-netclean",
+    "internalName": "netclean",
+    "name": "NetClean 净网",
+    "author": "七七~ & DeepSeek",
+    "lastUpdated": "2026-12-18T15:57:55Z",
+    "stars": 0,
+    "version": "1.5.0",
+    "minGameVersion": "160",
+    "hasIcon": false,
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "NetClean 净网 — 在网络层过滤服务器聊天与弹窗（整包丢弃、零闪现），真正进入服务器后自动记录当前服务器、掉线自动重连；\n规则可在游戏内编辑，支持 Windows 与 Android。客户端侧模组，不添加内容。\nNetClean filters server chat and popups at the network layer (no flicker) and auto-rejoins the current\nserver after network drops. Rules are editable in-game; works on Windows and Android.\n设置 / Settings: Settings → Mods → NetClean",
+    "releases":{
+      "160":{
+        "id": 488131771,
+        "version": "1.5.0"
+      }
+    }
   },
   {
     "repo": "kennyzhang0819/mindustry-survivors",
@@ -6731,7 +6765,7 @@
     "internalName": "endless wars",
     "name": "Endless Wars",
     "author": "Gander",
-    "lastUpdated": "2026-12-14T12:17:53Z",
+    "lastUpdated": "2026-12-18T14:43:00Z",
     "stars": 2,
     "version": "0.9.05",
     "minGameVersion": "159",
@@ -13221,7 +13255,7 @@
     "internalName": "aquarion",
     "name": "Aquarion",
     "author": "twcash",
-    "lastUpdated": "2026-12-16T20:23:03Z",
+    "lastUpdated": "2026-12-18T15:14:35Z",
     "stars": 136,
     "version": "4.5.1",
     "minGameVersion": "160.7",
