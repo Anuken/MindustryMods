@@ -2436,6 +2436,20 @@
     "description": "Перенос арсенала из игры Forts в мир Mindustry.  \nТребует вдумчивой логистики и качественной защиты базы."
   },
   {
+    "repo": "chasm18/mindustrymodxzerson",
+    "internalName": "xzerson",
+    "name": "X-Zerson",
+    "author": "Chasm",
+    "lastUpdated": "2026-12-22T04:07:39Z",
+    "stars": 0,
+    "version": "1.0.0",
+    "minGameVersion": "160",
+    "hasIcon": false,
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Mindustry Java mod template, complete with EntityAnno integration."
+  },
+  {
     "repo": "chatharrabi-afk/mobile-mapshot-reborn-",
     "internalName": "mobile-mapshot-reborn",
     "name": "Mobile Mapshot [V8]",
@@ -11220,6 +11234,21 @@
     "description": "A masive mod that will be small at first yea i am young and an young dev but i will learn how do code good also i will use libresprites bc i dont have money for asesprite ( also forgive me for my spelling i suck at it."
   },
   {
+    "repo": "robert-qm/mindustry-stationed-manager",
+    "internalName": "hold-position-for-all-units",
+    "name": "全单位原地驻守",
+    "author": "豆包",
+    "lastUpdated": "2026-12-22T04:46:03Z",
+    "stars": 0,
+    "version": "1.1.0",
+    "minGameVersion": "159",
+    "hasIcon": false,
+    "hasScripts": true,
+    "hasJava": false,
+    "description": "给全游戏所有单位（塞普罗 / 埃雷基尔 / 海军 / 空军 / 支援机）解锁可用的「原地驻守」姿态：单位不再追击，只对进入自身武器射程的目标开火，空军可以停在防空炮射程外持续输出。驻守时位移完全交给引擎自身的单位碰撞物理，被友军挤开时会像原版维修单位一样柔和地滑开，不会被钉死、也不会抽搐。\nAdds a working hold-position stance to every unit: they stop chasing, fire only at targets inside their own weapon range, and still get pushed around softly by unit collisions, just like vanilla repair units.",
+    "iosCompatible": true
+  },
+  {
     "repo": "robo-coppe/domex-mod",
     "internalName": "domex-mod",
     "name": "Domex",
@@ -12287,7 +12316,7 @@
     "internalName": "astramod",
     "name": "Operation: Aziris",
     "author": "Slashkig, IAmRustee, VoidThreader",
-    "lastUpdated": "2026-12-20T01:26:08Z",
+    "lastUpdated": "2026-12-22T04:34:01Z",
     "stars": 11,
     "version": "0.4.1",
     "minGameVersion": "160",
