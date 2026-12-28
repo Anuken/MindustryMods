@@ -649,13 +649,14 @@
     "name": "Depthustry",
     "author": "ofetios",
     "lastUpdated": "2026-12-27T18:21:46Z",
-    "stars": 1,
+    "stars": 2,
     "version": "0.1.0",
     "minGameVersion": "160",
-    "hasIcon": false,
+    "hasIcon": true,
     "hasScripts": false,
     "hasJava": true,
     "description": "Mindustry in 3D. You can turn and tilt the camera, and blocks and units have 3D models. Works on normal servers.",
+    "iconHash": "5F69B6FA44CD240AEFA708B1DA7F31F02EE2A85DB09022E064758F068960F016",
     "releases":{
       "160":{
         "id": 499780656,
@@ -5332,6 +5333,26 @@
     "iconHash": "15B12C821FEC3B7D1A0D05DA9294F7517151806EA6021713DC17BA5273291B76"
   },
   {
+    "repo": "issenxiao/mindustry-mobile-tweaks",
+    "internalName": "mobile-tweaks",
+    "name": "Mobile Tweaks",
+    "author": "issenxiao",
+    "lastUpdated": "2026-12-28T09:51:19Z",
+    "stars": 0,
+    "version": "0.1.0",
+    "minGameVersion": "154",
+    "hasIcon": false,
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "移动端操作优化：单击建筑打开对应建造菜单（不自动选中方块）；长按拖动摆放传送带时沿手指折线自动转向。",
+    "releases":{
+      "160":{
+        "id": 500650286,
+        "version": "0.1.0"
+      }
+    }
+  },
+  {
     "repo": "itskirby69/mincedustry",
     "internalName": "mincedustry",
     "name": "Mincedustry",
@@ -8403,7 +8424,7 @@
     "internalName": "triangle",
     "name": "triangle-mod",
     "author": "October",
-    "lastUpdated": "2026-12-27T15:02:59Z",
+    "lastUpdated": "2026-12-28T09:16:22Z",
     "stars": 1,
     "version": "0.2.2.7",
     "minGameVersion": "160",
