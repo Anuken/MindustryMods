@@ -575,7 +575,7 @@
     "internalName": "fenadi",
     "name": "Fenadi",
     "author": "Akilis81x",
-    "lastUpdated": "2026-12-30T13:46:11Z",
+    "lastUpdated": "2026-12-30T14:22:26Z",
     "stars": 2,
     "version": "0.2",
     "minGameVersion": "158.1",
@@ -3181,6 +3181,20 @@
     "iconHash": "D5D1415A0199C6070B0AE9EC2349E5109D88C68851261E2F107362EDFF2144D8"
   },
   {
+    "repo": "determination-wind/patchviewer",
+    "internalName": "patchviewer",
+    "name": "PatchViewer / 补丁查看器",
+    "author": "DeterMination",
+    "lastUpdated": "2026-12-27T04:11:04Z",
+    "stars": 4,
+    "version": "2.5.0",
+    "minGameVersion": "154",
+    "hasIcon": false,
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Native database and quick before/after diff viewer for Mindustry datapatches. / 保持原版数据库显示的数据补丁与快捷差异查看器。"
+  },
+  {
     "repo": "determination-wind/pinyinsearchsupport",
     "internalName": "pinyinsearchsupport-dev",
     "name": "PinyinSearchSupport / 拼音搜索支持",
@@ -5418,17 +5432,17 @@
   },
   {
     "repo": "isaac10025-afk/missing-items-icon",
-    "internalName": "patchviewer",
-    "name": "PatchViewer / 补丁查看器",
-    "author": "DeterMination",
+    "internalName": "missing-items-icon",
+    "name": "Missing Items Icon",
+    "author": "PizzaMan",
     "lastUpdated": "2026-12-30T02:05:43Z",
     "stars": 0,
-    "version": "2.5.0",
-    "minGameVersion": "154",
+    "version": "1.0.0",
+    "minGameVersion": "160",
     "hasIcon": false,
     "hasScripts": true,
-    "hasJava": true,
-    "description": "Native database and quick before/after diff viewer for Mindustry datapatches. / 保持原版数据库显示的数据补丁与快捷差异查看器。"
+    "hasJava": false,
+    "description": "When a building stops because the core ran out of something, the missing items blink on top of it."
   },
   {
     "repo": "issenxiao/mindustry-mobile-tweaks",
@@ -7375,7 +7389,7 @@
     "name": "Foo's Client Installer",
     "author": "foo, buthed010203",
     "lastUpdated": "2026-03-12T20:50:04Z",
-    "stars": 61,
+    "stars": 62,
     "version": "1.2.5",
     "minGameVersion": "136",
     "hasIcon": true,
@@ -8680,7 +8694,7 @@
     "internalName": "oleksiyresprites",
     "name": "Oleksiy's Stuff",
     "author": "oleskiy",
-    "lastUpdated": "2026-12-30T10:08:52Z",
+    "lastUpdated": "2026-12-30T15:52:33Z",
     "stars": 6,
     "version": "0.24",
     "minGameVersion": "160",
@@ -11669,6 +11683,26 @@
     "hasJava": false,
     "description": "A fresh visual refresh for select vanilla Serpulo content. Reimagining familiar blocks, items, and units with a cleaner look.",
     "iconHash": "3541630F4F79C996109309251CC17D7554B6CFD403E2CEF055F00BE0F8E1085F"
+  },
+  {
+    "repo": "toiter120-hash/client-arf",
+    "internalName": "client-arf",
+    "name": "Client-Arf",
+    "author": "Client-Arf",
+    "lastUpdated": "2026-12-30T15:55:06Z",
+    "stars": 0,
+    "version": "1.3.0",
+    "minGameVersion": "160",
+    "hasIcon": false,
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Клиентский Java-мод для Mindustry v8 с оверлеями, автоматизацией, антигрифом, поиском логики и переводчиком чата по мотивам AbyssOfStarlight/mindustry-client.",
+    "releases":{
+      "160":{
+        "id": 504161794,
+        "version": "1.3.0"
+      }
+    }
   },
   {
     "repo": "toiter120-hash/mindustry-chat-gradient",
