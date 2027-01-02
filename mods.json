@@ -702,11 +702,10 @@
     "stars": 7,
     "version": "[red]0.7",
     "minGameVersion": "157",
-    "hasIcon": true,
+    "hasIcon": false,
     "hasScripts": false,
     "hasJava": false,
-    "description": "Adds new content to vanilla still in very early development, also scaping malis.",
-    "iconHash": "C8537C304BB163A5192891FC627A2D6E65FA8E0DB0609D3843B7585BBF67085B"
+    "description": "Adds new content to vanilla still in very early development, also scaping malis."
   },
   {
     "repo": "alexeysinelnik2000-code/mindustry-mod-flying-bases",
@@ -7175,7 +7174,7 @@
     "internalName": "ve",
     "name": "Vanilla Expansion (VE)",
     "author": "火星人076 & 128_OTEML",
-    "lastUpdated": "2027-01-02T08:45:04Z",
+    "lastUpdated": "2027-01-02T10:16:41Z",
     "stars": 56,
     "version": "2.1.3.6",
     "minGameVersion": "160",
@@ -7308,14 +7307,14 @@
     "internalName": "modding-tools-melu",
     "name": "Mod editor",
     "author": "@Melushka_frr & Claude",
-    "lastUpdated": "2027-01-01T14:14:45Z",
+    "lastUpdated": "2027-01-02T10:44:29Z",
     "stars": 4,
-    "version": "Build 6",
+    "version": "Build 7",
     "minGameVersion": "159",
     "hasIcon": true,
     "hasScripts": true,
     "hasJava": false,
-    "description": "(Vibecoded)\nThis mod adds few tools what can help with modding",
+    "description": "(Vibecoded)\nThis mod adds few tools what can help with modding\nalso its related to Patch Editor and i type this so there's no confusion about the authors",
     "iconHash": "0D6455840F687687CD2C47700D6E05745CA22A7E6E46144A449AC16415BE6064"
   },
   {
@@ -7323,9 +7322,9 @@
     "internalName": "trieg-melu",
     "name": "Trieg",
     "author": "Trieg team <3",
-    "lastUpdated": "2027-01-01T19:42:49Z",
+    "lastUpdated": "2027-01-02T10:57:18Z",
     "stars": 2,
-    "version": "0.0.8, build 18, act 1",
+    "version": "0.1.0, build 20, act 1",
     "minGameVersion": "159.4",
     "hasIcon": true,
     "hasScripts": true,
@@ -11576,7 +11575,7 @@
     "internalName": "lost-signal",
     "name": "Mindustry: Lost signal",
     "author": "author= TypeCmds-failed.exe",
-    "lastUpdated": "2027-01-02T04:03:59Z",
+    "lastUpdated": "2027-01-02T10:26:10Z",
     "stars": 0,
     "version": "0.0.3",
     "minGameVersion": "160.3",
@@ -12025,6 +12024,26 @@
     "hasJava": false,
     "description": "A fresh visual refresh for select vanilla Serpulo content. Reimagining familiar blocks, items, and units with a cleaner look.",
     "iconHash": "3541630F4F79C996109309251CC17D7554B6CFD403E2CEF055F00BE0F8E1085F"
+  },
+  {
+    "repo": "toiter120-hash/client-arf",
+    "internalName": "client-arf",
+    "name": "Client-Arf",
+    "author": "Client-Arf",
+    "lastUpdated": "2026-12-31T20:54:23Z",
+    "stars": 0,
+    "version": "1.9.5",
+    "minGameVersion": "160",
+    "hasIcon": false,
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "Клиентский Java-мод для Mindustry v8 с оверлеями, автоматизацией, антигрифом, поиском логики и переводчиком чата по мотивам AbyssOfStarlight/mindustry-client.",
+    "releases":{
+      "160":{
+        "id": 504253598,
+        "version": "1.5.2"
+      }
+    }
   },
   {
     "repo": "toiter120-hash/mindustry-chat-gradient",
