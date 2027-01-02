@@ -702,10 +702,11 @@
     "stars": 7,
     "version": "[red]0.7",
     "minGameVersion": "157",
-    "hasIcon": false,
+    "hasIcon": true,
     "hasScripts": false,
     "hasJava": false,
-    "description": "Adds new content to vanilla still in very early development, also scaping malis."
+    "description": "Adds new content to vanilla still in very early development, also scaping malis.",
+    "iconHash": "C8537C304BB163A5192891FC627A2D6E65FA8E0DB0609D3843B7585BBF67085B"
   },
   {
     "repo": "alexeysinelnik2000-code/mindustry-mod-flying-bases",
@@ -1806,7 +1807,7 @@
     "internalName": "virtuality",
     "name": "Virtuality",
     "author": "bttodi",
-    "lastUpdated": "2027-01-02T07:15:05Z",
+    "lastUpdated": "2027-01-02T13:23:47Z",
     "stars": 19,
     "version": "v8-entropy",
     "minGameVersion": "160.4",
@@ -7174,7 +7175,7 @@
     "internalName": "ve",
     "name": "Vanilla Expansion (VE)",
     "author": "火星人076 & 128_OTEML",
-    "lastUpdated": "2027-01-02T10:16:41Z",
+    "lastUpdated": "2027-01-02T13:53:27Z",
     "stars": 56,
     "version": "2.1.3.6",
     "minGameVersion": "160",
@@ -7983,27 +7984,6 @@
     "description": "A Java mindustry mod that lets you modify the environment."
   },
   {
-    "repo": "mzhze/infinity-mod",
-    "internalName": "infinity-mod",
-    "name": "Infinity Mod",
-    "author": "Zero",
-    "lastUpdated": "2026-12-20T11:18:29Z",
-    "stars": 4,
-    "version": "0.96.1_beta",
-    "minGameVersion": "160",
-    "hasIcon": true,
-    "hasScripts": false,
-    "hasJava": true,
-    "description": "RU: Этот мод добавляет бесконечное количество новых заводов, турелей, юнитов и функций, которых вы ещё нигде не видели.\n\nENG: This mod adds an endless stream of new factories, turrets, units and features you've never seen before.",
-    "iconHash": "7372D80090B1D76A63E725CE7550D517969D045BE219DFE909EF4FBFC8DD7330",
-    "releases":{
-      "160":{
-        "id": 489212314,
-        "version": "0.96.1_beta"
-      }
-    }
-  },
-  {
     "repo": "nadeeshafdo/aiassistmod",
     "internalName": "ai-advisor",
     "name": "AI Advisor",
@@ -8702,7 +8682,7 @@
     "internalName": "triangle",
     "name": "triangle-mod",
     "author": "October",
-    "lastUpdated": "2027-01-01T05:31:52Z",
+    "lastUpdated": "2027-01-02T13:51:25Z",
     "stars": 1,
     "version": "0.2.2.7",
     "minGameVersion": "160",
@@ -8788,9 +8768,9 @@
     "internalName": "library-of-oleksia",
     "name": "Library of Oleksia",
     "author": "olek",
-    "lastUpdated": "2027-01-01T22:10:01Z",
+    "lastUpdated": "2027-01-02T13:51:17Z",
     "stars": 1,
-    "version": "1.1",
+    "version": "1.1.1",
     "minGameVersion": "160",
     "hasIcon": false,
     "hasScripts": false,
@@ -8896,7 +8876,7 @@
     "internalName": "bettersave",
     "name": "BetterSave",
     "author": "MTS",
-    "lastUpdated": "2026-12-15T18:26:21Z",
+    "lastUpdated": "2027-01-02T13:45:21Z",
     "stars": 9,
     "version": "0.7.0",
     "minGameVersion": "146",
@@ -9680,9 +9660,9 @@
     "internalName": "combine",
     "name": "组合工厂",
     "author": "R",
-    "lastUpdated": "2026-12-07T10:02:35Z",
+    "lastUpdated": "2027-01-02T13:47:06Z",
     "stars": 3,
-    "version": "2.8",
+    "version": "2.8.9",
     "minGameVersion": "160.1",
     "hasIcon": true,
     "hasScripts": false,
@@ -9709,9 +9689,9 @@
     "internalName": "merge",
     "name": "合体建筑",
     "author": "R",
-    "lastUpdated": "2026-11-26T13:20:11Z",
+    "lastUpdated": "2027-01-02T13:48:05Z",
     "stars": 0,
-    "version": "1.1",
+    "version": "1.4",
     "minGameVersion": "160.1",
     "hasIcon": false,
     "hasScripts": false,
@@ -12030,9 +12010,9 @@
     "internalName": "client-arf",
     "name": "Client-Arf",
     "author": "Client-Arf",
-    "lastUpdated": "2026-12-31T20:54:23Z",
+    "lastUpdated": "2027-01-02T13:56:34Z",
     "stars": 0,
-    "version": "1.9.5",
+    "version": "1.10.4",
     "minGameVersion": "160",
     "hasIcon": false,
     "hasScripts": false,
@@ -13448,6 +13428,26 @@
     "description": "A basic SLF4J implementation for Mindustry."
   },
   {
+    "repo": "xqingxix/starlight-plague-mindustrymod",
+    "internalName": "starlight",
+    "name": "星辉瘟疫",
+    "author": "XQingXiX",
+    "lastUpdated": "2027-01-02T13:31:42Z",
+    "stars": 0,
+    "version": "1.2.21",
+    "minGameVersion": "160",
+    "hasIcon": false,
+    "hasScripts": false,
+    "hasJava": true,
+    "description": "收集凋星微尘，凝聚流明晶，冶炼辉合金并锻造恒星核心。使用星芒、尘暴、柯伊伯、双子座和曜日抵御敌人。\n新增行星莫塔里安、16 种物品、3 种液体、125 种建筑、22 种陆空单位、4 种核心机与 7 种状态效果。",
+    "releases":{
+      "160":{
+        "id": 507650451,
+        "version": "1.2.21"
+      }
+    }
+  },
+  {
     "repo": "xvddd8670/mindustry_transparent_green_units",
     "internalName": "transparent-units-toggle",
     "name": "Transparent Units (Toggle)",
@@ -13494,9 +13494,9 @@
     "internalName": "mod-hot-reload",
     "name": "Mod Hot Reload",
     "author": "DeepSeek x yancat",
-    "lastUpdated": "2027-01-01T11:09:54Z",
+    "lastUpdated": "2027-01-02T13:58:14Z",
     "stars": 0,
-    "version": "0.1.5",
+    "version": "0.1.6",
     "minGameVersion": "160.7",
     "hasIcon": false,
     "hasScripts": false,
@@ -13504,8 +13504,8 @@
     "description": "实验性 Mod，不保证全部功能或版本可用。代码由 DeepSeek 编写，思路来自 yancat。在模组菜单或本地单人游戏的暂停菜单里一键重新加载全部 Mod，并自动恢复当前地图状态。",
     "releases":{
       "160.9":{
-        "id": 494956429,
-        "version": "0.1.5"
+        "id": 507661719,
+        "version": "0.1.6"
       },
       "160.8":{
         "id": 492370478,
